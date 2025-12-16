@@ -1,9 +1,9 @@
 "use client";
 
-import { useState, useRef, type ReactNode } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+import { type ReactNode, useRef, useState } from "react";
+import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 interface AnimationTaskLayoutProps {
   title: string;

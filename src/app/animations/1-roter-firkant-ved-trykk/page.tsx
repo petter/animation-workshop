@@ -1,6 +1,6 @@
-import { SimpleRotationTask } from "./task";
-import { SimpleRotationSolution } from "./solution";
 import { AnimationTaskLayout } from "@/components/animation-task-layout";
+import { SimpleRotationSolution } from "./solution";
+import { SimpleRotationTask } from "./task";
 
 export default function SimpleRotationPage() {
   return (

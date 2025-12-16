@@ -1,6 +1,6 @@
-import { LoadingEffectTask } from "./task";
-import { LoadingEffectSolution } from "./solution";
 import { AnimationTaskLayout } from "@/components/animation-task-layout";
+import { LoadingEffectSolution } from "./solution";
+import { LoadingEffectTask } from "./task";
 
 export default function LoadingEffectPage() {
   return (

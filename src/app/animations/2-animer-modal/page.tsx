@@ -1,6 +1,6 @@
-import { ModalAnimationTask } from "./task";
-import { ModalAnimationSolution } from "./solution";
 import { AnimationTaskLayout } from "@/components/animation-task-layout";
+import { ModalAnimationSolution } from "./solution";
+import { ModalAnimationTask } from "./task";
 
 export default function ModalAnimationPage() {
   return (

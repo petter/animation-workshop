@@ -1,6 +1,6 @@
-import { NumberCounterTask } from "./task";
-import { NumberCounterSolution } from "./solution";
 import { AnimationTaskLayout } from "@/components/animation-task-layout";
+import { NumberCounterSolution } from "./solution";
+import { NumberCounterTask } from "./task";
 
 export default function NumberCounterPage() {
   return (
