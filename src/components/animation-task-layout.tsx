@@ -2,6 +2,7 @@
 
 import { useState, useRef, type ReactNode } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import Link from "next/link";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 
 interface AnimationTaskLayoutProps {
@@ -67,6 +68,12 @@ export function AnimationTaskLayout({
     <div className="min-h-screen w-full bg-gray-950 p-8">
       <div className="max-w-4xl mx-auto flex flex-col gap-8">
         <div>
+          <Link
+            href="/"
+            className="inline-block text-gray-400 hover:text-white mb-4 transition-colors text-sm"
+          >
+            ← Tilbake til oversikt
+          </Link>
           <h1 className="text-4xl font-bold mb-4 text-white">{title}</h1>
           <p className="text-lg text-gray-400">{description}</p>
         </div>
