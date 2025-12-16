@@ -4,6 +4,14 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 
+/**
+ * Oppgave: Legg til animasjon på firkanten slik at den roterer 90 grader ved hvert klikk
+ *
+ * Tips:
+ * - Les dokumentasjonen for animate prop: https://motion.dev/docs/animate
+ * - Les dokumentasjonen for transition: https://motion.dev/docs/transition
+ * - Bruk isRotated state til å bestemme rotasjonsvinkelen
+ */
 export function SimpleRotationTask() {
   const [isRotated, setIsRotated] = useState(false);
 

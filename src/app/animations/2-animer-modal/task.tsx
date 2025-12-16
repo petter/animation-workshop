@@ -4,6 +4,16 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Button } from "@/components/ui/button";
 
+/**
+ * Oppgave: Legg til animasjoner på modal og backdrop slik at de animerer inn og ut jevnt
+ *
+ * Tips:
+ * - Les dokumentasjonen for AnimatePresence: https://motion.dev/docs/animate-presence
+ * - Les dokumentasjonen for initial/animate/exit props: https://motion.dev/docs/animate
+ * - Les dokumentasjonen for transition: https://motion.dev/docs/transition
+ * - Backdrop kan animere opacity (gjennomsiktighet)
+ * - Modal kan animere opacity, scale (størrelse) og y (vertikal posisjon)
+ */
 export function ModalAnimationTask() {
   const [isOpen, setIsOpen] = useState(false);
 
