@@ -1,0 +1,64 @@
+"use client";
+
+import { useState } from "react";
+import { motion, AnimatePresence } from "motion/react";
+import { Button } from "@/components/ui/button";
+
+export function ModalAnimationSolution() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <div className="flex flex-col items-center gap-8 p-12">
+      <Button onClick={() => setIsOpen(true)}>Åpne modal</Button>
+
+      <AnimatePresence>
+        {isOpen && (
+          <>
+            {/* Backdrop */}
+            <motion.div
+              className="fixed inset-0 bg-black/50 z-40"
+              onClick={() => setIsOpen(false)}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.2, ease: "easeInOut" }}
+            />
+
+            {/* Modal Box */}
+            <motion.div
+              className="fixed inset-0 z-50 flex items-center justify-center p-4"
+              onClick={() => setIsOpen(false)}
+            >
+              <motion.div
+                className="bg-white rounded-xl shadow-2xl p-8 max-w-md w-full"
+                onClick={(e) => e.stopPropagation()}
+                initial={{ opacity: 0, scale: 0.9, y: 20 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.9, y: 20 }}
+                transition={{
+                  duration: 0.3,
+                  ease: [0.16, 1, 0.3, 1], // Custom easing for smooth feel
+                }}
+              >
+                <h2 className="text-2xl font-bold mb-4">Modal tittel</h2>
+                <p className="text-gray-600 mb-6">Jeg er en modal :)</p>
+                <div className="flex gap-4">
+                  <Button
+                    variant="outline"
+                    onClick={() => setIsOpen(false)}
+                    className="flex-1"
+                  >
+                    Avbryt
+                  </Button>
+                  <Button onClick={() => setIsOpen(false)} className="flex-1">
+                    Bekreft
+                  </Button>
+                </div>
+              </motion.div>
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
